@@ -4,7 +4,7 @@ Dropwyse is an interactive teaching app for wetting, contact angles and surface 
 
 | Branch | Cloudflare address |
 | --- | --- |
-| `main` — student version | https://dropwyse.ipt-apps.workers.dev/ |
+| `main` — student version | https://dropwyse.tinymatter.app/ |
 | `dev` — development | https://dev-dropwyse.ipt-apps.workers.dev/ |
 
 These are the deployment addresses configured for the migration. They become available after the repository is connected to Cloudflare Workers Builds.
